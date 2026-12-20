@@ -62,3 +62,4 @@ if __name__ == '__main__':
     end = time.time()
     print('elapsed time: {}'.format(end - start))
     os.system('rm samples/*')
+
